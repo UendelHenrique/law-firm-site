@@ -25,5 +25,9 @@ def index():
 def landing():
     return render_template('landing.html')
 
+@app.route('/tarefas')
+def tasks():
+    return render_template('tarefas.html')
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', debug=True, port=5000)
